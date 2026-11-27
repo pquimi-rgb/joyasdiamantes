@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alta joyería artesanal especializada en cadenas de oro y anillos de diamante certificados. Elegancia atemporal y exclusividad.">
+    <title>AURÉLIA | Alta Joyería & Diamantes</title>
+    
+    <!-- Google Fonts: Cormorant Garamond (Editorial/Lujo) & Montserrat (Moderna/Limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Barra de Anuncio Superior -->
+    <div class="top-bar">
+        <p>ENVÍO ASEGURADO DE CORTESÍA EN TODAS LAS PIEZAS &bull; CERTIFICACIÓN GIA INCLUIDA</p>
+    </div>
+
+    <!-- Navegación Principal -->
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">
+                <i data-lucide="menu"></i>
+            </button>
+
+            <a href="#inicio" class="brand-logo">
+                AURÉLIA
+                <span>ALTA JOYERÍA</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Inicio</a>
+                <a href="#coleccion">Colección</a>
+                <a href="#artesania">Artesanía</a>
+                <a href="#atelier">Atelier a Medida</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="searchToggle" aria-label="Buscar">
+                    <i data-lucide="search"></i>
+                </button>
+                <button class="icon-btn cart-btn" id="cartToggle" aria-label="Bolsa de compras">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1920&q=85" alt="Anillos de diamante y cadenas de oro de lujo" class="hero-bg">
+        
+        <div class="hero-content fade-in-up">
+            <span class="subtitle">COLECCIÓN ETERNA 2026</span>
+            <h1>Destellos que trascienden el tiempo</h1>
+            <p>Cadenas de oro macizo de 18k y anillos con diamantes naturales seleccionados a mano por nuestros maestros gemólogos.</p>
+            <div class="hero-buttons">
+                <a href="#coleccion" class="btn btn-primary">Explorar Colección</a>
+                <a href="#atelier" class="btn btn-outline">Diseño Exclusivo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Pilares de Calidad -->
+    <section class="pillars">
+        <div class="container pillars-grid">
+            <div class="pillar-item">
+                <i data-lucide="gem"></i>
+                <h3>Diamantes Certificados</h3>
+                <p>Cada gema cuenta con certificación internacional GIA e IGI garantizando pureza y corte ideal.</p>
+            </div>
+            <div class="pillar-item">
+                <i data-lucide="shield-check"></i>
+                <h3>Oro Macizo 18 Quilates</h3>
+                <p>Trabajamos exclusivamente con oro ético de 18k amarillo, blanco y rosa con sello de contraste.</p>
+            </div>
+            <div class="pillar-item">
+                <i data-lucide="sparkles"></i>
+                <h3>Garantía Vitalicia</h3>
+                <p>Mantenimiento anual, limpieza ultrasónica y revisión de engastes sin costo de por vida.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section id="coleccion" class="collection section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">PIEZAS DESTACADAS</span>
+                <h2>Nuestra Selección Exclusiva</h2>
+                <div class="divider"></div>
+            </div>
+
+            <!-- Filtros de Categoría -->
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Todas las Piezas</button>
+                <button class="filter-btn" data-filter="anillos">Anillos de Diamante</button>
+                <button class="filter-btn" data-filter="cadenas">Cadenas de Oro</button>
+                <button class="filter-btn" data-filter="conjuntos">Alta Gala</button>
+            </div>
+
+            <!-- Grid de Productos (Renderizado dinámicamente con JS) -->
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </section>
+
+    <!-- Sección Artesanía / Storytelling -->
+    <section id="artesania" class="craftsmanship section-padding">
+        <div class="container craft-grid">
+            <div class="craft-image">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85" alt="Detalle artesanal de anillo de diamante">
+                <div class="experience-badge">
+                    <span class="number">18K</span>
+                    <span class="text">Pureza &amp; Maestría</span>
+                </div>
+            </div>
+            <div class="craft-content">
+                <span class="subtitle">EL ARTE DEL ENGARCE</span>
+                <h2>Perfección en cada milímetro</h2>
+                <p>En nuestro taller, cada eslabón de nuestras cadenas cubanas, figaro y barbadas es soldado y pulido a mano para lograr una caída fluida y un brillo espejo inigualable.</p>
+                <p>Nuestros anillos solitarios y pavé están diseñados bajo microscopio para permitir que la luz atraviese cada faceta del diamante, maximizando su fuego y centelleo natural.</p>
+                
+                <ul class="craft-list">
+                    <li><i data-lucide="check"></i> Engaste artesanal bajo microscopio binocular</li>
+                    <li><i data-lucide="check"></i> Estuche de presentación en piel y madera lacada</li>
+                    <li><i data-lucide="check"></i> Grabado personalizado de cortesía en el interior</li>
+                </ul>
+
+                <a href="#contacto" class="btn btn-dark">Agendar Cita Privada</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Atelier / Cotización Personalizada -->
+    <section id="atelier" class="atelier section-padding">
+        <div class="container">
+            <div class="atelier-box">
+                <div class="atelier-text">
+                    <span class="subtitle">BESPOKE &amp; PERSONALIZACIÓN</span>
+                    <h2>Crea una joya única en el mundo</h2>
+                    <p>¿Buscas un quilataje específico, un diseño de cadena a medida o un anillo de compromiso irrepetible? Nuestros diseñadores trabajan contigo desde el boceto 3D hasta la entrega final.</p>
+                </div>
+                <form id="customOrderForm" class="atelier-form">
+                    <div class="form-row">
+                        <input type="text" id="clientName" placeholder="Tu nombre completo" required>
+                        <input type="tel" id="clientPhone" placeholder="WhatsApp / Teléfono" required>
+                    </div>
+                    <div class="form-row">
+                        <select id="pieceType" required>
+                            <option value="" disabled selected>Tipo de pieza deseada</option>
+                            <option value="Anillo de Compromiso Diamante">Anillo de Compromiso con Diamante</option>
+                            <option value="Cadena de Oro 18k">Cadena de Oro 18k (Cubana / Figaro / Tenis)</option>
+                            <option value="Anillo Churumbela / Eternity">Anillo Eternity / Churumbela</option>
+                            <option value="Diseño Personalizado">Otro Diseño a Medida</option>
+                        </select>
+                        <select id="goldTone" required>
+                            <option value="" disabled selected>Metal preferido</option>
+                            <option value="Oro Amarillo 18k">Oro Amarillo 18k</option>
+                            <option value="Oro Blanco 18k">Oro Blanco 18k</option>
+                            <option value="Oro Rosa 18k">Oro Rosa 18k</option>
+                            <option value="Platino 950">Platino 950</option>
+                        </select>
+                    </div>
+                    <textarea id="pieceDetails" rows="3" placeholder="Cuéntanos detalles (largo de cadena en cm, quilates deseados, presupuesto estimado...)" required></textarea>
+                    <button type="submit" class="btn btn-primary full-width">Solicitar Asesoría Privada</button>
+                    <p id="formFeedback" class="form-feedback"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#inicio" class="brand-logo light">
+                    AURÉLIA
+                    <span>ALTA JOYERÍA</span>
+                </a>
+                <p>Especialistas en cadenas de oro de alto gramaje y anillos de diamante certificados. Excelencia, discreción y legado.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#coleccion">Catálogo Completo</a></li>
+                    <li><a href="#artesania">Certificación GIA</a></li>
+                    <li><a href="#atelier">Diseño a Medida</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Atención al Cliente</h4>
+                <ul>
+                    <li><a href="#atelier">Guía de Tallas de Anillos</a></li>
+                    <li><a href="#atelier">Largo de Cadenas</a></li>
+                    <li><a href="#contacto">Envíos Asegurados</a></li>
+                    <li><a href="#contacto">Garantía y Cuidados</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Showroom &amp; Contacto</h4>
+                <p><i data-lucide="map-pin"></i> Atención Privada Previa Cita</p>
+                <p><i data-lucide="phone"></i> +593 99 000 0000</p>
+                <p><i data-lucide="mail"></i> concierge@aureliajoyeria.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURÉLIA Alta Joyería. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Drawer del Carrito de Compras -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Tu Selección</h3>
+            <button class="icon-btn" id="closeCart" aria-label="Cerrar bolsa">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Items dinámicos -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total Estimado</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <p class="cart-note">Incluye certificado de autenticidad y envío asegurado.</p>
+            <button class="btn btn-primary full-width" id="checkoutWhatsAppBtn">
+                <i data-lucide="message-circle"></i> Finalizar Pedido vía WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Modal de Vista Rápida de Producto -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeModal" aria-label="Cerrar detalles">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Detalles dinámicos -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Botón Flotante de WhatsApp -->
+    <a href="https://wa.me/593990000000?text=Hola%20AUR%C3%89LIA,%20me%20interesa%20recibir%20asesor%C3%ADa%20sobre%20sus%20cadenas%20y%20anillos%20de%20diamante." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
